@@ -8,7 +8,7 @@ The Dominions 3 version [here](https://code.google.com/p/dom3-mod-inspector/wiki
 
 ### Feedback
 
-Post feedback [here](http://www.desura.com/games/dominions-4-thrones-of-ascensions/forum/thread/dom-4-data-inspector).
+Post feedback [here](http://steamcommunity.com/app/259060/discussions/0/392184342869643127/).
 
 ### Credit
 
