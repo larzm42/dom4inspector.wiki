@@ -7,7 +7,7 @@ An online reference for Illwinter's strategy game [Dominions 4](http://www.illwi
 The Dominions 3 version [here](https://code.google.com/p/dom3-mod-inspector/wiki/FAQ) still applies.
 
 #### Can I download the mod inspector?
-Yes.. you can download it with SVN and serve it yourself. But its easier to use it online here
+Yes. There is a link [here](http://steamcommunity.com/app/259060/discussions/0/392184342869643127/) to a standalone version that can be run on Windows. 
 
 #### Can I use it with my own mod?
 Yes (but this won't work in older browsers or probably, IE).
